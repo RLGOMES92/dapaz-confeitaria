@@ -19,14 +19,14 @@ export default function Hero() {
         {/* Eyebrow */}
         <div className="inline-flex items-center gap-1.5 bg-rose-50 border border-rose-100 text-rose-500 text-[11px] font-semibold uppercase tracking-widest px-3 py-1 rounded-full">
           <Sparkles size={11} />
-          Feito com amor no condomínio
+          Feito com amor em Vila Andrade · Morumbi
         </div>
 
         {/* Headline */}
         <h1 className="font-display text-4xl font-bold leading-tight text-stone-900">
-          Doce{" "}
+          Da Paz{" "}
           <span className="relative inline-block">
-            Arte
+            Confeitaria
             {/* Underline accent */}
             <span
               aria-hidden
@@ -37,7 +37,7 @@ export default function Hero() {
         </h1>
 
         <p className="text-sm text-stone-500 leading-relaxed max-w-xs mx-auto">
-          Bolos de pote na pronta entrega e encomendas artesanais, direto para o seu apartamento.
+          Bolos de pote na pronta entrega e bolos personalizados por encomenda — Rua Cascado, 38, Vila Andrade, São Paulo.
         </p>
       </div>
     </header>

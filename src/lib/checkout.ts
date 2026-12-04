@@ -11,7 +11,7 @@ export function formatPrice(cents: number): string {
 
 function buildWhatsAppMessage(items: CartItem[], total: number): string {
   const lines: string[] = [
-    "🎂 *NOVO PEDIDO — Doce Arte*",
+    "🎂 *NOVO PEDIDO — Da Paz Confeitaria*",
     "─────────────────────────",
     "",
     "*📋 Itens do Pedido:*",

@@ -1,7 +1,7 @@
 {
-  "name": "Doce Arte — Confeitaria Artesanal",
-  "short_name": "Doce Arte",
-  "description": "Bolos de pote e encomendas artesanais com entrega no condomínio.",
+  "name": "Da Paz Confeitaria",
+  "short_name": "Da Paz",
+  "description": "Bolos de pote R$10–R$12 e bolos personalizados por encomenda em Vila Andrade, Morumbi, São Paulo.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFF8F3",

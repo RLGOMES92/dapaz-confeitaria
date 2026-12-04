@@ -47,7 +47,7 @@ export function SocialButtons() {
         href={instagramUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Instagram da Doce Arte"
+        aria-label="Instagram da Da Paz Confeitaria"
         className="w-12 h-12 flex items-center justify-center rounded-full shadow-lg active:scale-90 transition-transform duration-150"
         style={{
           background: "linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7)",
@@ -60,7 +60,7 @@ export function SocialButtons() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp da Doce Arte"
+        aria-label="WhatsApp da Da Paz Confeitaria"
         className="w-12 h-12 flex items-center justify-center rounded-full bg-[#25D366] shadow-lg active:scale-90 transition-transform duration-150"
       >
         <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white" aria-hidden>

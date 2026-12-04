@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dapaz-confeitaria.vercel.app/sitemap.xml
